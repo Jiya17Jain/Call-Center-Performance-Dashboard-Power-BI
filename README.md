@@ -3,6 +3,8 @@
 This project presents an interactive Call Center Performance Dashboard developed using Microsoft Power BI.
 The dashboard provides insights into call volume, agent performance, resolution efficiency, customer satisfaction, and talk duration trends to support data-driven decision-making.
 
+---
+
 🎯 **Objectives**
 
   -  Monitor total call activity.
@@ -16,6 +18,8 @@ The dashboard provides insights into call volume, agent performance, resolution 
   -  Study talk time patterns.
 
   -  Identify peak call hours.
+
+ ---
 
 📌 **Key KPIs**
 
@@ -31,6 +35,7 @@ The dashboard provides insights into call volume, agent performance, resolution 
 
 📈 **Resolution Rate**: 89.94%
 
+---
 
 📊 **Dashboard Features**
 
@@ -96,6 +101,8 @@ Visualized using **Horizontal Bar Chart**.
 
   -  Displayed using **Area Line Chart**.
 
+ ---
+
 🎛️ **Interactive Filters**
 
   -  Topic Slicer — Filter by service type.
@@ -103,6 +110,8 @@ Visualized using **Horizontal Bar Chart**.
   -  Day Buttons — Filter metrics day-wise.
 
   -  Enhances user-driven exploration.
+
+ ---
 
 🛠️ **Tools & Technologies**
 
@@ -113,3 +122,25 @@ Visualized using **Horizontal Bar Chart**.
   -  Power Query
 
   -  Data Modeling
+
+ ---
+
+📂 **Repository Structure**
+
+📁 Call-Center-Dashboard
+
+│── 📄 CallCenterDashboard.pbix
+
+│── 📄 README.md
+
+│──  dashboard_preview.png
+
+---
+
+👩‍💻 **Author**
+
+Jiya Jain
+Aspiring Data Analyst | Power BI Developer
+
+---
+
